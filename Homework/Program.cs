@@ -2,13 +2,15 @@
 using Homework.CLI._1;
 using Homework.CLI._2;
 using Homework.CLI._3;
+using Homework.Collections._1;
+using Homework.Delegates._2;
+using Homework.GC._1;
+using Homework.GC._2;
 using Homework.Interfaces._1;
 using Homework.Interfaces._2;
 using Homework.Operators._2;
 using Homework.Opperators._1;
 using System.Linq.Expressions;
-using Homework.GC._1;
-using Homework.GC._2;
 
 namespace Homework
 {
@@ -129,6 +131,97 @@ namespace Homework
             //}
 
             // 
+
+            // Collections
+            // 1
+            //FindMedian<int> fm = new FindMedian<int>();
+            //List<int> ints = new List<int>() { 1, 2, 3, 5, 6 };
+            //List<int> ints1 = new List<int>() { 1, 2, 3, 4, 5, 6 };
+            //List<int> ints2 = null;
+
+            //fm.GetIntMedian(ints);
+            //fm.GetIntMedian(ints1);
+            //try
+            //{
+            //    fm.GetStringMedian(ints2);
+            //}
+            //catch (Exception ex)
+            //{
+            //    Console.WriteLine(ex.Message);
+            //}
+
+            // 2
+            //FindMedian<string> fms = new FindMedian<string>();
+            //var strings = new List<string> {
+            //    "banana", "cherry", "apple", "pineapple", "pear"
+            //};
+            //var strings1 = new List<string> {
+            //    "banana", "cherry", "apple", "pineapple", "pear", "strawberry"
+            //};
+
+            //List<string> strings2 = null;
+            //fms.GetStringMedian(strings);
+            //fms.GetStringMedian(strings1);
+            //try
+            //{
+            //    fms.GetStringMedian(strings2);
+            //}
+            //catch (Exception ex)
+            //{
+            //    Console.WriteLine(ex.Message);
+            //}
+
+            // Delegates
+            // 1
+            //DateTime dt = DateTime.Now;
+            //Action<DateTime> ShowTime = s => Console.WriteLine($"{s.Hour}:{s.Minute}:{s.Second}");
+            //ShowTime(dt);
+
+            //Action<DateTime> ShowDate = s => Console.WriteLine($"{s.Month}/{s.Day}/{s.Year}");
+            //ShowDate(dt);
+
+            //Action<DateTime> ShowDay = s => Console.WriteLine(s.DayOfWeek);
+            //ShowDay(dt);
+
+            //Func<int, int, int> CalculateTriangleArea = (a, h) => (a * h) / 2;
+            //Console.WriteLine(CalculateTriangleArea(10, 25));
+
+            //Func<int, int, int> CalculateRectangleArea = (a, b) => (a + b) * 2;
+            //Console.WriteLine(CalculateRectangleArea(10, 25));
+
+            // Predicate = only bool
+
+            // 2
+            //Creditcard card = new Creditcard(
+            //    "6767 1452 8842 2169",
+            //    "Petro Poroshenko",
+            //    DateTime.Now.AddYears(7),
+            //    1234,
+            //    2000.0,
+            //    1000.0);
+
+            //card.AccountReplenished += sum =>
+            //    Console.WriteLine($"Account replenished: +{sum}");
+
+            //card.MoneySpent += sum =>
+            //    Console.WriteLine($"Money spent: -{sum}");
+
+            //card.CreditStarted += () =>
+            //    Console.WriteLine("Credit money started");
+
+            //card.TargetAmountReached += balance =>
+            //    Console.WriteLine($"Target reached! Balance: {balance}");
+
+            //card.PinChanged += () =>
+            //    Console.WriteLine("PIN changed");
+
+            //Console.WriteLine(card.ToString());
+            //card.Spend(1500.0);
+            //card.Replenish(3000.0);
+            //card.ChangePin(4321);
+            //Console.WriteLine(card.ToString());
+
+
         }
     }
 }
